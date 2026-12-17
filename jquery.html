@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js" integrity="sha256-hjRvPkFLO1JGZFMXGrzdpG6TlsHDyjp4PQeqLWRcMzk=" crossorigin="anonymous"></script>
+    <script>
+        $(document).ready(function()
+{
+    $("#chnttxt").click(function()
+    {
+        $("#heading").text("welcome to jquery!");
+
+    });
+    $("#chngclr").click(function()
+    {
+        $("body").css("background-color","green");
+
+    });
+    
+    $("#btnhide").click(function()
+    
+
+{
+    $("#image").hide()
+    });
+    $("#btnshow").click(function(){
+  $("#image").show();
+
+  $("#btnon").click(function(){
+    $("#bulb").attr("src","./bulb image.jpg");
+});
+     $("#btnon").click(function(){
+    $("#bulb").attr("src","./offbulb.jpg");
+
+});
+});
+
+
+
+    </script>
+</head>
+<body>
+    <h1 id="heading">yoga morning</h1>
+
+    <img src="./yoga.jpg" alt="" id="image" height="400" width="400">
+
+    <button id="chnttxt">chnge text</button>
+
+    <button id="btnhide">hide</button>
+    <button id="chngclr">chng color</button>
+    <button id="btnshow">show</button>
+    <button id="btnon">on</button>
+     <button id="btnoff">off</button>
+
+   
+   
+</body>
+</html>
